@@ -12,12 +12,17 @@ Orbital_Project/
 |   `-- case_analysis/
 |       |-- elliptical_study_v1.json
 |       `-- hyperbolic_study_v1.json
-`-- orbit_calculation/
+|-- orbit_calculation/
     |-- Planet.m
     |-- numerical_two_body_solver.m
     |-- numeric_elliptical_orbit_case_1.m
     |-- numeric_hyperbolic_trajectory_sample.m
     `-- Figure_1.png
+|-- photos_case_studies/
+    |-- elliptical_nummeric.png
+    |-- elliptical_analytical.png
+    |-- hyperbolic_numeric.png
+    `-- hyperbolic_analytical.png
 ```
 
 ## Features
@@ -113,6 +118,36 @@ Using the included JSON values, the example scripts calculate:
 | --- | ---: | ---: | --- |
 | Elliptical | 6.6743e16 m^3/s^2 | 240,003,610,301.68893 m^2/s | Radius 464,958.7407 m at 0 s; orbital period 141.3446 s |
 | Hyperbolic | 3.98722682e14 m^3/s^2 | 77,332,500,000 m^2/s | Radius 15,934,364.156 m and true anomaly 93.2059 degrees at 2055.7 s |
+
+### Numerical and analytical case studies
+
+The analytical Python results were calibrated against the numerical two-body simulations.
+
+#### Elliptical orbit
+
+For the elliptical case, the eccentricity was obtained from the numerical simulation by analyzing the extreme values of the trajectory: the semi-major axis and the focus distance. Using these values in the Python analytical model produced a near-perfect analytical graph.
+
+The analytical ellipse is flipped relative to the numerical result. This difference is a point of perspective: the two plots use an opposite orientation in the coordinate frame, while the orbital shape and dimensions agree.
+
+**Numerical simulation**
+
+![Elliptical numerical case study](./photos_case_studies/elliptical_nummeric.png)
+
+**Analytical Python solution**
+
+![Elliptical analytical case study](./photos_case_studies/elliptical_analytical.png)
+
+#### Hyperbolic trajectory
+
+For the hyperbolic case, the analytical problem was matched to the numerical result by analyzing the numerically calculated position at a true anomaly of 90 degrees, where `x = 0`. The eccentricity was then adjusted through manual iteration in the Python program until the analytical hyperbolic graph correctly matched the expected 90-degree position.
+
+**Numerical simulation**
+
+![Hyperbolic numerical case study](./photos_case_studies/hyperbolic_numeric.png)
+
+**Analytical Python solution**
+
+![Hyperbolic analytical case study](./photos_case_studies/hyperbolic_analytical.png)
 
 ## MATLAB Requirements
 
