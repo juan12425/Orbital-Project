@@ -95,7 +95,7 @@ The script loads the study cases from `case_analysis`, prints the calculated orb
 
 | Parameter | Numerical value |
 | --- | ---: |
-| Eccentricity | 1.05 |
+| Eccentricity | 1.35 |
 | Primary mass (`m1`) | 10 kg |
 | Secondary mass (`m2`) | 5.974e24 kg |
 | Periapsis radius (`rp`) | 7,500,000 m |

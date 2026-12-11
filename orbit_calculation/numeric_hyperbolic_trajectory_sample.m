@@ -19,9 +19,9 @@ Z_02 = 0;
 
 % --- Body 2 Initial Velocity ---
 
-v_esc = sqrt(2*miu/X_02) 
+v_esc = sqrt(2*miu/X_02);
 Xdot_02 = 0;        
-Ydot_02 = 1.1*v_esc;  
+Ydot_02 = 1.1*v_esc
 Zdot_02 = 0;       
 
 %state vector

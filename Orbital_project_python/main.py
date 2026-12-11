@@ -33,5 +33,5 @@ def main_hyperbolic():
         hyperbolic_orbit.r_calculation(item['time'])
         print(hyperbolic_orbit)
 
-main_elliptical() 
+""" main_elliptical()  """
 main_hyperbolic()
